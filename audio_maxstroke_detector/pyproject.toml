@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=67", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "audio-maxstroke-detector"
+version = "0.1.0"
+description = "Detect maximum-stroke frames in metal bending-machine videos using audio impacts and visual fallback."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "audio_maxstroke_detector contributors" }
+]
+license = { text = "MIT" }
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Topic :: Multimedia :: Video",
+  "Topic :: Scientific/Engineering :: Image Processing",
+]
+
+[project.scripts]
+maxstroke-detect = "audio_maxstroke_detector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

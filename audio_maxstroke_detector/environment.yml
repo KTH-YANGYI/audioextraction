@@ -1,0 +1,17 @@
+name: audio-maxstroke-detector
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - scipy
+  - pandas
+  - opencv
+  - pysoundfile
+  - librosa
+  - matplotlib
+  - tqdm
+  - typer
+  - ffmpeg
+  - pytest
+  - pip

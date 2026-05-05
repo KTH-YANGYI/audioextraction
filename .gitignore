@@ -1,0 +1,19 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Detector run artifacts can be regenerated from the source video.
+audio_maxstroke_detector/output/*
+!audio_maxstroke_detector/output/.gitkeep
+
+# Local environments and editor metadata.
+.venv/
+venv/
+env/
+*.egg-info/
+.idea/
+.vscode/
+
